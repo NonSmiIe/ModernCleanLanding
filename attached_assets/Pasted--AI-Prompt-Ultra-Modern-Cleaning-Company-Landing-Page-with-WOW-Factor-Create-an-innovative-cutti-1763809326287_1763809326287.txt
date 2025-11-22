@@ -1,0 +1,379 @@
+# AI Prompt: Ultra-Modern Cleaning Company Landing Page with WOW Factor
+
+Create an innovative, cutting-edge React landing page for a professional cleaning company that breaks conventional design patterns while maintaining usability. This should be a memorable, stunning experience.
+
+## Design Requirements
+
+### Color Scheme
+- **Primary Color**: Tiffany Blue (#0ABAB5, #81D8D0, #B2E5E0)
+- **Secondary Colors**: White (#FFFFFF), Cream (#FFFEF7)
+- **Accent Colors**: Deep Charcoal (#2D3142), Coral (#FF6B6B), Gold (#FFD700)
+- **Gradients**: Tiffany to white, tiffany to turquoise, holographic shimmer effects
+
+### Layout Structure
+
+1. **Hero Section - INNOVATIVE "SPLIT REVEAL" DESIGN**
+   - **Left Half**: Immersive full-height video/animated background of cleaning transformation (before/after morphing)
+   - **Right Half**: Interactive 3D floating content card with glassmorphism effect
+   - **Split Line**: Animated vertical divider with particles/bubbles flowing upward
+   - **Hero Card Features**:
+     - Animated 3D rotating logo that responds to mouse movement
+     - Headline with liquid text effect (letters appear like water droplets)
+     - Interactive bubble elements that pop when clicked
+     - Floating price tag with glowing pulse effect showing starting price
+     - Dual CTAs: "Волшебное преображение" (magical glow effect) & "Узнать цену" (price calculator popup)
+   - **Scroll Interaction**: On scroll, split sections merge with smooth transition
+   - **Background**: Animated gradient mesh with slow-moving organic shapes
+   - **Mouse Trail**: Sparkle/cleaning particles follow cursor movement
+
+2. **Services Section - "INTERACTIVE ROOM EXPLORER"**
+   - **3D Isometric Room Layout**: Animated apartment visualization showing different rooms
+   - **Clickable Rooms**: Each room is interactive - click to reveal service details
+   - **Hover Effects**: Rooms light up with tiffany glow, furniture animates
+   - **Service Cards Pop-up**: Modal appears with pricing and booking option
+   - **Services Display**:
+     - Поддерживающая уборка (Regular Cleaning) - icon: sparkles
+     - Генеральная уборка (Deep Cleaning) - icon: star burst
+     - Уборка после ремонта (Post-Renovation) - icon: construction to clean
+     - Удаление плесени (Mold Removal) - icon: shield
+     - Химчистка мебели (Furniture Deep Clean) - icon: sofa
+     - Стирка и глажка (Laundry & Ironing) - icon: clothes
+     - Мойка окон (Window Cleaning) - icon: window sparkle
+   - **Alternative Layout**: Bento grid with different sized cards, each with unique animation
+   - **Background**: Subtle grid pattern with floating cleaning icons
+
+3. **Pricing Section - "INTERACTIVE PRICE CALCULATOR"** 🎯
+   - **Hero Feature**: Animated apartment builder where user selects rooms
+   - **Visual Apartment Model**: 3D/isometric view that builds as user adds rooms
+   - **Interactive Selection**:
+     - Room type selector with beautiful icons (Studio, 1-room, 2-room, 3-room)
+     - Service type tabs: "Поддерживающая" | "Генеральная" | "После ремонта"
+     - Additional options: Extra rooms (+30/50/70 gel), Windows (8/18 gel/m²), Kitchen only
+   - **Real-time Price Display**: Large animated number that morphs as selections change
+   - **Pricing Structure Display**:
+
+   **ПОДДЕРЖИВАЮЩАЯ УБОРКА** (Regular Cleaning - Tiffany gradient card)
+   ```
+   Студия / 1-комн.        70-90 ₾
+   Евродвушка / 2-комн.    120 ₾
+   Евротрешка / 3-комн.    150 ₾
+   Доп. комната/санузел    +30 ₾
+   Только кухня            90 ₾
+   ```
+
+   **ГЕНЕРАЛЬНАЯ УБОРКА** (Deep Cleaning - Gold gradient card with "Most Popular" badge)
+   ```
+   Студия / 1-комн.        100-120 ₾
+   Евродвушка / 2-комн.    170 ₾
+   Евротрешка / 3-комн.    220 ₾
+   Доп. комната/санузел    +50 ₾
+   Только кухня            110 ₾
+   Мойка окон              8 ₾/м²
+   ```
+
+   **УБОРКА ПОСЛЕ РЕМОНТА** (Post-Renovation - Coral accent card)
+   ```
+   1-комн. квартира        280 ₾
+   2-комн. квартира        340 ₾
+   3-комн. квартира        400 ₾
+   Доп. комната/санузел    +70 ₾
+   Мойка окон              18 ₾/м²
+   ```
+
+   **ДОПОЛНИТЕЛЬНЫЕ УСЛУГИ** (Additional Services - Expandable accordion)
+   ```
+   СТИРКА И ГЛАЖКА:
+   • Стирка белья (1 кг)           10 ₾
+   • Кондиционер                   включено
+   • Подкрахмаливание (1 кг)       3 ₾
+   • Стирка личного белья          индивидуально
+   • Глажка белья (1 кг)           20 ₾
+
+   СПЕЦИАЛЬНЫЕ УСЛУГИ:
+   • Удаление плесени              индивидуально
+   • Химчистка мебели              индивидуально
+   • Мелкий бытовой ремонт         от 50 ₾
+   ```
+
+   - **Design Elements**:
+     - Each price card has unique hover animation (lift + glow + particles)
+     - Currency symbol (₾) with subtle shimmer effect
+     - "Индивидуально" badges with animated question mark icon
+     - Popular service has animated flame/star icon
+     - Smooth morphing transitions between price views
+     - Bottom sticky bar: "Ваша цена: [calculated] ₾" with "Заказать" button
+
+4. **Why Choose Us - "FLOATING STATS GALAXY"**
+   - **Concept**: Stats float like planets in space on dark tiffany gradient
+   - **Interactive Elements**:
+     - Hover on stat bubble to see details expand
+     - Bubbles slowly orbit and rotate
+     - Mouse proximity causes bubbles to react (magnetic effect)
+   - **Stats to Display**:
+     - "1000+ довольных клиентов" (animated counter)
+     - "5 лет опыта" (years incrementing)
+     - "Eco-friendly продукты" (leaf icon pulsing)
+     - "Обученные специалисты" (certificate icon)
+     - "Гарантия качества" (shield with checkmark)
+   - **Visual**: Connecting lines between bubbles that glow on hover
+   - **Background**: Particle system with cleaning-themed icons
+
+5. **Process Section - "JOURNEY TIMELINE"**
+   - **Innovative Scroll-Driven Animation**: Horizontal path that user follows
+   - **Design**: Curvy SVG path with animated dashed line filling as you scroll
+   - **Steps** (each with unique 3D icon):
+     1. 📱 "Онлайн заявка" - Phone morphing animation
+     2. 📅 "Выбор даты" - Calendar pages flipping
+     3. 👥 "Приезд команды" - Van driving animation
+     4. ✨ "Волшебство уборки" - Sparkle burst effect
+     5. ✅ "Идеальный результат" - Checkmark with confetti
+   - **Interactive**: Click step to see details in side panel
+   - **Background**: Gradient that changes color for each step
+
+6. **Testimonials - "SOCIAL PROOF WALL"**
+   - **Masonry Layout**: Pinterest-style grid of testimonial cards
+   - **Card Types**:
+     - Video testimonials (auto-play on hover)
+     - Photo before/after sliders
+     - Text reviews with 5-star animations
+     - Instagram-style posts
+   - **Animations**:
+     - Cards fade in with stagger effect on scroll
+     - Hover: card lifts and casts shadow
+     - Stars fill with liquid gold effect
+     - Rating count-up animation
+   - **Filter Options**: "Все отзывы" | "С фото" | "Видео"
+   - **Trust Badges**: Google reviews, Facebook rating widgets
+
+7. **Contact/Booking Section - "MAGIC BOOKING EXPERIENCE"**
+   - **Full-Screen Immersive Mode**: Click "Заказать уборку" triggers fullscreen overlay
+   - **Multi-Step Form with Progress**:
+     - Step 1: Service type selection (large visual cards)
+     - Step 2: Apartment configuration (interactive room builder)
+     - Step 3: Date & time (beautiful calendar with availability highlighting)
+     - Step 4: Contact details (minimal, elegant inputs)
+     - Step 5: Confirmation (animated summary card)
+   - **Visual Feedback**:
+     - Progress bar at top with liquid fill effect
+     - Each step slides in from right
+     - Completed steps show checkmark animation
+     - Real-time price updates in sticky corner
+   - **Form Animations**:
+     - Input labels float up on focus with tiffany underline animation
+     - Error states: gentle shake + red glow
+     - Success: Confetti burst + checkmark morphing
+   - **Background**: Blurred backdrop with glassmorphism card
+   - **Alternative Quick Contact**: Floating WhatsApp/Telegram/Phone buttons with pulse
+
+8. **Footer - "DELIGHTFUL ENDING"**
+   - **Dark Tiffany Gradient Background** with subtle texture
+   - **Layout**: 4-column responsive grid
+     - Column 1: Animated logo + tagline
+     - Column 2: Quick links (Services, Prices, About)
+     - Column 3: Contact info with hover-to-reveal animations
+     - Column 4: Newsletter signup with glow effect
+   - **Social Media Icons**:
+     - Floating with gentle hover lift
+     - Icon changes to brand color on hover
+     - Tooltip with platform name
+   - **Bottom Bar**:
+     - Copyright text
+     - Payment methods icons (animated on scroll into view)
+     - Language switcher (RU/EN/GE flags)
+   - **Back-to-Top Button**:
+     - Circular button with rocket icon
+     - Appears with bounce when scrolled 50%
+     - Smooth scroll with parallax effect
+     - Shows scroll progress as circular border fill
+
+## Animation & Interaction Requirements
+
+### Tailwind CSS Animations
+- Use `@keyframes` for custom animations
+- Implement transition utilities: `transition-all`, `duration-300`, `ease-in-out`
+- Transform effects: `hover:scale-105`, `hover:-translate-y-2`
+- Opacity animations: `animate-fade-in`, `animate-slide-up`
+- Custom pulse and bounce effects for CTAs
+
+### Advanced Animations (Framer Motion or similar)
+- **Scroll-triggered animations**: Elements fade/slide in when 50% visible
+- **Parallax effects**: Background images move slower than foreground
+- **Stagger animations**: Child elements animate in sequence
+- **Page transitions**: Smooth fade between sections
+- **Hover interactions**:
+  - Cards lift and show shadow
+  - Buttons grow with ripple effect
+  - Images zoom slightly on hover
+- **Loading animations**: Skeleton screens or spinners
+- **Micro-interactions**:
+  - Form input focus effects
+  - Checkbox/radio animations
+  - Dropdown slide animations
+  - Modal fade-in with backdrop blur
+
+### Specific Animation Examples
+```
+- Hero headline: Fade in from bottom with 0.8s delay
+- Service cards: Stagger fade-in (each 0.1s apart)
+- Counter numbers: Count from 0 to target in 2s
+- Timeline: Draw line from left to right on scroll
+- Testimonials: Slide with fade, 5s auto-rotate
+- Form submit: Button shake if error, success checkmark animation
+- Floating elements: Gentle up/down movement (infinite loop)
+```
+
+## Technical Stack
+
+### Required Technologies
+- **React** (18+) with functional components and hooks
+- **Tailwind CSS** (3+) with custom configuration
+- **Framer Motion** for complex animations
+- **React Icons** or **Lucide React** for icons
+- **React Hook Form** for form handling
+- **React Intersection Observer** for scroll animations
+- **Swiper** or **Embla Carousel** for testimonials
+
+### Project Structure
+```
+src/
+├── components/
+│   ├── Hero.jsx
+│   ├── Services.jsx
+│   ├── WhyChooseUs.jsx
+│   ├── Process.jsx
+│   ├── Testimonials.jsx
+│   ├── Pricing.jsx
+│   ├── Contact.jsx
+│   ├── Footer.jsx
+│   └── ui/
+│       ├── Button.jsx
+│       ├── Card.jsx
+│       ├── Input.jsx
+│       └── AnimatedCounter.jsx
+├── assets/
+│   └── images/
+├── styles/
+│   └── globals.css
+├── utils/
+│   └── animations.js
+└── App.jsx
+```
+
+## Tailwind Configuration
+
+### Custom Theme Extension
+```javascript
+// tailwind.config.js
+theme: {
+  extend: {
+    colors: {
+      tiffany: {
+        50: '#E6F9F8',
+        100: '#B2E5E0',
+        200: '#81D8D0',
+        300: '#4FCBC0',
+        400: '#0ABAB5',
+        500: '#099994',
+        600: '#077873',
+        700: '#055752',
+        800: '#033631',
+        900: '#021E1B',
+      },
+      navy: '#1A2332',
+    },
+    animation: {
+      'fade-in': 'fadeIn 0.6s ease-out',
+      'slide-up': 'slideUp 0.6s ease-out',
+      'slide-in-right': 'slideInRight 0.6s ease-out',
+      'bounce-slow': 'bounce 3s infinite',
+      'pulse-slow': 'pulse 3s infinite',
+      'float': 'float 6s ease-in-out infinite',
+    },
+    keyframes: {
+      fadeIn: {
+        '0%': { opacity: '0' },
+        '100%': { opacity: '1' },
+      },
+      slideUp: {
+        '0%': { transform: 'translateY(20px)', opacity: '0' },
+        '100%': { transform: 'translateY(0)', opacity: '1' },
+      },
+      slideInRight: {
+        '0%': { transform: 'translateX(100px)', opacity: '0' },
+        '100%': { transform: 'translateX(0)', opacity: '1' },
+      },
+      float: {
+        '0%, 100%': { transform: 'translateY(0)' },
+        '50%': { transform: 'translateY(-20px)' },
+      },
+    },
+  },
+}
+```
+
+## Responsive Design
+- Mobile-first approach
+- Breakpoints: sm (640px), md (768px), lg (1024px), xl (1280px), 2xl (1536px)
+- Hamburger menu with smooth slide-in animation on mobile
+- Touch-friendly buttons (minimum 44x44px)
+- Optimized images with lazy loading
+
+## Content Guidelines
+
+### Copy Suggestions
+- **Headline**: "Sparkling Clean Homes, Every Time" or "Your Trusted Cleaning Experts"
+- **Subheadline**: "Professional cleaning services that transform your space into a spotless sanctuary"
+- **CTAs**: "Book Now", "Get Free Quote", "Schedule Cleaning"
+
+### Images/Icons
+- Hero: Modern home interior or cleaning professional
+- Services: Custom icons for each service type
+- Process: Step-by-step illustrations
+- Testimonials: Customer photos (use placeholder avatars)
+- Background: Subtle patterns or gradient meshes
+
+## Performance Optimizations
+- Lazy load images below the fold
+- Use CSS animations where possible (better performance)
+- Implement skeleton loading states
+- Optimize animation frame rates
+- Debounce scroll listeners
+- Use `will-change` for animated elements
+
+## Accessibility
+- Proper heading hierarchy (h1, h2, h3)
+- Alt text for all images
+- ARIA labels for interactive elements
+- Keyboard navigation support
+- Focus indicators on interactive elements
+- Reduced motion preference support (`prefers-reduced-motion`)
+
+## Additional Features
+- Smooth scrolling between sections
+- Sticky header that changes style on scroll
+- Back-to-top button appears after scrolling
+- Interactive before/after image slider
+- Animated statistics/achievements section
+- Integration placeholders for booking system
+- Google Maps embed for location (if needed)
+- Live chat widget placeholder
+
+## Deliverables
+1. Fully functional React application
+2. Responsive design working on all devices
+3. All animations and transitions implemented
+4. Clean, commented code
+5. Tailwind configuration file
+6. Package.json with all dependencies
+7. README with setup instructions
+
+## Example Component Code Structure
+Each component should:
+- Use Framer Motion for scroll animations
+- Include Tailwind CSS for styling
+- Be fully responsive
+- Have hover states and interactions
+- Include proper prop validation
+- Use semantic HTML
+
+Start with the Hero section and build each section with complete animations, then integrate them into the main App component.
